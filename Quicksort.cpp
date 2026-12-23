@@ -35,7 +35,7 @@ void quicksort(vector<int>& arr, int st, int end) {
 
 int main() {
 
-    vector<int> arr = {5, 2, 6, 4, 1, 3};
+    vector<int> arr = {5, 2,12,42,3};
 
     quicksort(arr, 0, arr.size() - 1);
 
